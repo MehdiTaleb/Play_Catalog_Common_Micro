@@ -10,3 +10,4 @@ E:\Projects\Play.Common\src\Play.Common\obj\Debug\net5.0\Play.Common.dll
 E:\Projects\Play.Common\src\Play.Common\obj\Debug\net5.0\refint\Play.Common.dll
 E:\Projects\Play.Common\src\Play.Common\obj\Debug\net5.0\Play.Common.pdb
 E:\Projects\Play.Common\src\Play.Common\obj\Debug\net5.0\ref\Play.Common.dll
+E:\Projects\Play.Common\src\Play.Common\obj\Debug\net5.0\Play.Common.sourcelink.json
